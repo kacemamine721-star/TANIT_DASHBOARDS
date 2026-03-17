@@ -1,4 +1,6 @@
-# TANIT: Campus Flood Intelligence Platform
+# <img src="tanit-logo.png" width="48" height="48" align="center" /> TANIT: Campus Flood Intelligence Platform
+
+![Project Demo](demo.gif)
 
 ![TANIT Architecture](https://img.shields.io/badge/AI-LightGBM-blue?style=for-the-badge)
 ![Geospatial](https://img.shields.io/badge/Geo-SRTM%20|%20ERA5-emerald?style=for-the-badge)

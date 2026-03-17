@@ -1,0 +1,38 @@
+{
+  "scenario_1": {
+    "label": "January 14, 2026 — 06:47 — ERA5 Forecast: 35mm/h over Manouba",
+    "rainfall_mmh": 35,
+    "cumulative_6h": 82,
+    "antecedent": 0.71,
+    "month": 1,
+    "hour": 7,
+    "description": "The January 2026 event. Worst flooding in 70 years across greater Tunis. Zone B critical."
+  },
+  "scenario_2": {
+    "label": "Moderate Autumn Event — October 2025",
+    "rainfall_mmh": 22,
+    "cumulative_6h": 45,
+    "antecedent": 0.4,
+    "month": 10,
+    "hour": 14,
+    "description": "Standard autumn rainfall. Zone B enters moderate risk."
+  },
+  "scenario_3": {
+    "label": "Light Spring Rain — All Clear",
+    "rainfall_mmh": 5,
+    "cumulative_6h": 12,
+    "antecedent": 0.15,
+    "month": 3,
+    "hour": 10,
+    "description": "Light spring rain. All zones green. Normal operations."
+  },
+  "scenario_4": {
+    "label": "Saturated Ground + Heavy Rain — December 2025",
+    "rainfall_mmh": 28,
+    "cumulative_6h": 65,
+    "antecedent": 0.85,
+    "month": 12,
+    "hour": 8,
+    "description": "48h prior rainfall saturated soil. New storm arriving. Multiple zones at risk."
+  }
+}

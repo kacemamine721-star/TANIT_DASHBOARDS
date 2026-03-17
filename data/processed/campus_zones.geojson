@@ -1,0 +1,694 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z1",
+        "zone_name": "Campus Zone Z1",
+        "catchment_area_ha": 0.72,
+        "flow_accumulation_index": 0.10500000000000001,
+        "drainage_threshold_mmh": 20.0,
+        "surface_impermeability": 0.54,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.5,
+        "drainage_points": [],
+        "buildings": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.060893269517315,
+              36.814529946364715
+            ],
+            [
+              10.060893269517315,
+              36.813716830572595
+            ],
+            [
+              10.059121838684481,
+              36.814529946364715
+            ],
+            [
+              10.060893269517315,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z2",
+        "zone_name": "Campus Zone Z2",
+        "catchment_area_ha": 5.82,
+        "flow_accumulation_index": 0.10500000000000001,
+        "drainage_threshold_mmh": 18.7,
+        "surface_impermeability": 0.61,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.63,
+        "drainage_points": [
+          {
+            "id": "DP-032",
+            "lon": 10.060762171966575,
+            "lat": 36.81588249056767,
+            "blockage_risk": 0.68,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-033",
+            "lon": 10.060537383690402,
+            "lat": 36.81564891247298,
+            "blockage_risk": 0.53,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-034",
+            "lon": 10.060231855135441,
+            "lat": 36.81530001304806,
+            "blockage_risk": 0.88,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-035",
+            "lon": 10.059837328773185,
+            "lat": 36.814973882463434,
+            "blockage_risk": 0.4,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-036",
+            "lon": 10.059433627379244,
+            "lat": 36.815392563366274,
+            "blockage_risk": 0.54,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-037",
+            "lon": 10.060747491915881,
+            "lat": 36.81627839646496,
+            "blockage_risk": 0.76,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-038",
+            "lon": 10.06009606466657,
+            "lat": 36.81669560120575,
+            "blockage_risk": 0.59,
+            "needs_maintenance": false
+          }
+        ],
+        "buildings": [
+          "Restaurant Universitaire"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.060893269517315,
+              36.814529946364715
+            ],
+            [
+              10.059121838684481,
+              36.814529946364715
+            ],
+            [
+              10.057950312872501,
+              36.815067695917755
+            ],
+            [
+              10.05806764004771,
+              36.81526324120977
+            ],
+            [
+              10.060893269517315,
+              36.818088870679375
+            ],
+            [
+              10.060893269517315,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z3",
+        "zone_name": "Campus Zone Z3",
+        "catchment_area_ha": 4.38,
+        "flow_accumulation_index": 0.10700000000000001,
+        "drainage_threshold_mmh": 20.6,
+        "surface_impermeability": 0.75,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.44,
+        "drainage_points": [
+          {
+            "id": "DP-012",
+            "lon": 10.062890779316437,
+            "lat": 36.81289513459764,
+            "blockage_risk": 0.5,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-013",
+            "lon": 10.063169700279524,
+            "lat": 36.81274528628051,
+            "blockage_risk": 0.12,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-014",
+            "lon": 10.062395327605694,
+            "lat": 36.81362821184314,
+            "blockage_risk": 0.26,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-015",
+            "lon": 10.06235128745363,
+            "lat": 36.813701666090004,
+            "blockage_risk": 0.62,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-016",
+            "lon": 10.061973276148397,
+            "lat": 36.81332704869408,
+            "blockage_risk": 0.54,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-017",
+            "lon": 10.061523699596057,
+            "lat": 36.81352390669147,
+            "blockage_risk": 0.28,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-018",
+            "lon": 10.06200263624978,
+            "lat": 36.813870610590314,
+            "blockage_risk": 0.57,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-019",
+            "lon": 10.061828310647845,
+            "lat": 36.81398299520357,
+            "blockage_risk": 0.75,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-020",
+            "lon": 10.061598934855835,
+            "lat": 36.81412696479386,
+            "blockage_risk": 0.11,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-021",
+            "lon": 10.062294402257217,
+            "lat": 36.81364363724081,
+            "blockage_risk": 0.74,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-022",
+            "lon": 10.062095304069754,
+            "lat": 36.814215109307334,
+            "blockage_risk": 0.66,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-023",
+            "lon": 10.062043923892343,
+            "lat": 36.81417177160089,
+            "blockage_risk": 0.37,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-024",
+            "lon": 10.062077871509558,
+            "lat": 36.81428342123547,
+            "blockage_risk": 0.22,
+            "needs_maintenance": false
+          }
+        ],
+        "buildings": [
+          "ESCT",
+          "Centre de Calcul EL KHAWARIZMI"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.060893269517315,
+              36.814529946364715
+            ],
+            [
+              10.063836226162127,
+              36.814529946364715
+            ],
+            [
+              10.063836226162127,
+              36.812365965227436
+            ],
+            [
+              10.060893269517315,
+              36.813716830572595
+            ],
+            [
+              10.060893269517315,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z4",
+        "zone_name": "Campus Zone Z4",
+        "catchment_area_ha": 10.63,
+        "flow_accumulation_index": 1.479,
+        "drainage_threshold_mmh": 19.7,
+        "surface_impermeability": 0.65,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.53,
+        "drainage_points": [
+          {
+            "id": "DP-025",
+            "lon": 10.060975032701567,
+            "lat": 36.81488794241592,
+            "blockage_risk": 0.87,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-026",
+            "lon": 10.060984207733247,
+            "lat": 36.81487251726897,
+            "blockage_risk": 0.37,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-027",
+            "lon": 10.061587007314648,
+            "lat": 36.81574880759442,
+            "blockage_risk": 0.17,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-028",
+            "lon": 10.06195400858186,
+            "lat": 36.815515963616505,
+            "blockage_risk": 0.18,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-029",
+            "lon": 10.061170460876351,
+            "lat": 36.816005155508044,
+            "blockage_risk": 0.78,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-030",
+            "lon": 10.062568735704458,
+            "lat": 36.81512960264567,
+            "blockage_risk": 0.58,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-031",
+            "lon": 10.063064187415204,
+            "lat": 36.81481228571302,
+            "blockage_risk": 0.75,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-039",
+            "lon": 10.061375064082828,
+            "lat": 36.81644439721521,
+            "blockage_risk": 0.79,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-040",
+            "lon": 10.062549468137927,
+            "lat": 36.81684103471821,
+            "blockage_risk": 0.56,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-041",
+            "lon": 10.060909889976623,
+            "lat": 36.816771990559864,
+            "blockage_risk": 0.66,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-042",
+            "lon": 10.061016320344114,
+            "lat": 36.816785211786495,
+            "blockage_risk": 0.14,
+            "needs_maintenance": false
+          }
+        ],
+        "buildings": [
+          "ISCAE",
+          "Universit\u00c3\u00a9 la Manouba",
+          "ISAMM"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.063836226162127,
+              36.814529946364715
+            ],
+            [
+              10.060893269517315,
+              36.814529946364715
+            ],
+            [
+              10.060893269517315,
+              36.818088870679375
+            ],
+            [
+              10.061841664183584,
+              36.81903726534564
+            ],
+            [
+              10.06358201728251,
+              36.817120921483905
+            ],
+            [
+              10.063836226162127,
+              36.816916091307526
+            ],
+            [
+              10.063836226162127,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z5",
+        "zone_name": "Campus Zone Z5",
+        "catchment_area_ha": 8.57,
+        "flow_accumulation_index": 0.113,
+        "drainage_threshold_mmh": 20.4,
+        "surface_impermeability": 0.65,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.46,
+        "drainage_points": [
+          {
+            "id": "DP-001",
+            "lon": 10.066258933446338,
+            "lat": 36.81253373521584,
+            "blockage_risk": 0.61,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-002",
+            "lon": 10.065868077096745,
+            "lat": 36.811677241250045,
+            "blockage_risk": 0.12,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-003",
+            "lon": 10.065501075829527,
+            "lat": 36.81207684168553,
+            "blockage_risk": 0.32,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-004",
+            "lon": 10.066113509194198,
+            "lat": 36.81249810937136,
+            "blockage_risk": 0.28,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-005",
+            "lon": 10.06629471606989,
+            "lat": 36.81199457117812,
+            "blockage_risk": 0.69,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-006",
+            "lon": 10.065946064866033,
+            "lat": 36.81223991332277,
+            "blockage_risk": 0.64,
+            "needs_maintenance": false
+          },
+          {
+            "id": "DP-007",
+            "lon": 10.066591069593168,
+            "lat": 36.812415472039476,
+            "blockage_risk": 0.81,
+            "needs_maintenance": true
+          },
+          {
+            "id": "DP-008",
+            "lon": 10.066391971405702,
+            "lat": 36.8128341669354,
+            "blockage_risk": 0.17,
+            "needs_maintenance": false
+          }
+        ],
+        "buildings": [
+          "ENSI/MSE",
+          "Manouba University Dispensary",
+          "Facult\u00c3\u00a9 des Lettres, des Arts et des humanit\u00c3\u00a9s"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.06677918280694,
+              36.814529946364715
+            ],
+            [
+              10.06677918280694,
+              36.810808315614146
+            ],
+            [
+              10.065126825089422,
+              36.8115087716031
+            ],
+            [
+              10.063914444278934,
+              36.812330061829556
+            ],
+            [
+              10.063836226162127,
+              36.812365965227436
+            ],
+            [
+              10.063836226162127,
+              36.814529946364715
+            ],
+            [
+              10.065932087013254,
+              36.814529946364715
+            ],
+            [
+              10.065205043206227,
+              36.81373798793206
+            ],
+            [
+              10.065302815852235,
+              36.81348377905244
+            ],
+            [
+              10.066328470079952,
+              36.814529946364715
+            ],
+            [
+              10.06677918280694,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z6",
+        "zone_name": "Campus Zone Z6",
+        "catchment_area_ha": 3.36,
+        "flow_accumulation_index": 4.513999999999999,
+        "drainage_threshold_mmh": 20.0,
+        "surface_impermeability": 0.58,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.5,
+        "drainage_points": [],
+        "buildings": [
+          "Centre de Publication Universitaire"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.063836226162127,
+              36.814529946364715
+            ],
+            [
+              10.063836226162127,
+              36.816916091307526
+            ],
+            [
+              10.066300096841506,
+              36.81493081421335
+            ],
+            [
+              10.065932087013254,
+              36.814529946364715
+            ],
+            [
+              10.063836226162127,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z7",
+        "zone_name": "Campus Zone Z7",
+        "catchment_area_ha": 7.82,
+        "flow_accumulation_index": 0.704,
+        "drainage_threshold_mmh": 20.0,
+        "surface_impermeability": 0.61,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.5,
+        "drainage_points": [],
+        "buildings": [
+          "Institut de presse et des sciences de l'informatio",
+          "Institut sup\u00c3\u00a9rieur de documentation de Tunis",
+          "Foyer Universitaire",
+          "Restaurant Universitaire Hassine Jaziri"
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.06677918280694,
+              36.814529946364715
+            ],
+            [
+              10.068840869467456,
+              36.814529946364715
+            ],
+            [
+              10.068001340882029,
+              36.81360110622765
+            ],
+            [
+              10.069291939809323,
+              36.812858034117994
+            ],
+            [
+              10.068001340882029,
+              36.8115087716031
+            ],
+            [
+              10.069722139451754,
+              36.810452827026225
+            ],
+            [
+              10.06938971245533,
+              36.810022627383795
+            ],
+            [
+              10.066925841775952,
+              36.81074614496424
+            ],
+            [
+              10.06677918280694,
+              36.810808315614146
+            ],
+            [
+              10.06677918280694,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z8",
+        "zone_name": "Campus Zone Z8",
+        "catchment_area_ha": 1.2,
+        "flow_accumulation_index": 7.114999999999999,
+        "drainage_threshold_mmh": 20.0,
+        "surface_impermeability": 0.87,
+        "elevation_gradient": 0.5,
+        "avg_blockage_risk": 0.5,
+        "drainage_points": [],
+        "buildings": []
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.06677918280694,
+              36.814529946364715
+            ],
+            [
+              10.06677918280694,
+              36.81498967334624
+            ],
+            [
+              10.067258268772376,
+              36.81547834103099
+            ],
+            [
+              10.068920403754497,
+              36.81461794174612
+            ],
+            [
+              10.068840869467456,
+              36.814529946364715
+            ],
+            [
+              10.06677918280694,
+              36.814529946364715
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

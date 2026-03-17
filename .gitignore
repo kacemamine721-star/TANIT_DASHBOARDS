@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Model artifacts
+*.pkl
+*.joblib
+*.txt.bak
+
+# Data files (large)
+data/raw/srtm/*.tif
+data/raw/era5/*.nc
+data/raw/sentinel2/
+*.nc
+*.tif
+
+# Environment
+.env
+serviceAccountKey.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+.next/
+out/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# ngrok
+ngrok.yml
+
+# Project specific ignores
+/docs/
+/antigravity-awesome-skills/
